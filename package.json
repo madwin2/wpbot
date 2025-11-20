@@ -1,0 +1,46 @@
+{
+  "name": "chatbot-alcohn-sellos",
+  "version": "0.1.0",
+  "description": "Bot automatizado de WhatsApp para ventas de sellos de bronce",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:chat": "node src/test-chat.js",
+    "lint": "eslint src/**/*.js",
+    "cleanup": "node scripts/cleanup.js",
+    "get-labels": "node get-label-ids.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "chatbot",
+    "sales",
+    "openai",
+    "gpt",
+    "ai"
+  ],
+  "author": "Alcohn",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "qrcode-terminal": "^0.12.0",
+    "qrcode": "^1.5.3",
+    "express": "^4.18.2",
+    "dotenv": "^16.4.5",
+    "winston": "^3.14.0",
+    "openai": "^4.60.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
